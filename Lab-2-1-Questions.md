@@ -1,0 +1,3 @@
+I was able to add switches and pc's using the bar at the bottom of the UI where there is a variety of devices to deploy such as cables devices and networking equipment. 
+Using the same menu on the bottom there is a variety of cables that are available to you for whatever use you need it for. In my case I was using the copper wires to connect the computers to the switches and split copper cable to connect the switches to allow the switches to share the network with the computers on the other switch. 
+You access the command prompt on a computer within packet tracer by clicking on a deployed computer and press the desktop tab and you'll see cmd on the top row of the applications available in the desktop.
