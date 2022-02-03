@@ -1,0 +1,1 @@
+In this lab I was asked to ping the gateway and get the mac addresses of my ping and the gateway mac address, the resulting address for me is 2c-f0-5d-5a-1f-d0 and the gateway mac was 01-00-5e-00-00-fb. 
